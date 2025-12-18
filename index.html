@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Premium Bookstore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Lumina.</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#featured" class="nav-link">Featured</a></li>
+                    <li><a href="#bestsellers" class="nav-link">Bestsellers</a></li>
+                    <li><a href="#about" class="nav-link">Our Story</a></li>
+                    <li><a href="#contact" class="btn btn-secondary">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow">Curated Collection</span>
+                    <h1 class="hero-title">Discover Worlds Within Pages</h1>
+                    <p class="hero-subtitle">Explore our hand-picked selection of timeless classics and modern masterpieces designed to ignite your imagination.</p>
+                    <div class="hero-buttons">
+                        <a href="#featured" class="btn btn-primary">Shop Collection</a>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Placeholder generic book image using CSS patterns or empty div with style -->
+                     <div class="book-stack-visual">
+                        <div class="book book-1"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-3"></div>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured" class="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Editor's Picks</h2>
+                    <a href="#" class="view-all">View All Books &rarr;</a>
+                </div>
+                <div class="book-grid">
+                    <!-- Book 1 -->
+                    <article class="book-card">
+                        <div class="book-cover-wrapper">
+                            <div class="book-cover" style="background: linear-gradient(45deg, #2c3e50, #4ca1af);">
+                                <span class="book-spine"></span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">The Silent Ocean</h3>
+                            <p class="book-author">Elena Fisher</p>
+                            <p class="book-price">$24.00</p>
+                            <button class="btn-add">Add to Bag</button>
+                        </div>
+                    </article>
+
+                    <!-- Book 2 -->
+                    <article class="book-card">
+                         <div class="book-cover-wrapper">
+                            <div class="book-cover" style="background: linear-gradient(45deg, #134e5e, #71b280);">
+                                <span class="book-spine"></span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">Forest of Echoes</h3>
+                            <p class="book-author">Marcus Thorne</p>
+                            <p class="book-price">$28.50</p>
+                            <button class="btn-add">Add to Bag</button>
+                        </div>
+                    </article>
+
+                    <!-- Book 3 -->
+                    <article class="book-card">
+                         <div class="book-cover-wrapper">
+                            <div class="book-cover" style="background: linear-gradient(45deg, #dad299, #b0dab9);">
+                                <span class="book-spine"></span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">Modern Architecture</h3>
+                            <p class="book-author">Sarah Jenkin</p>
+                            <p class="book-price">$45.00</p>
+                            <button class="btn-add">Add to Bag</button>
+                        </div>
+                    </article>
+
+                     <!-- Book 4 -->
+                     <article class="book-card">
+                        <div class="book-cover-wrapper">
+                           <div class="book-cover" style="background: linear-gradient(45deg, #4568dc, #b06ab3);">
+                               <span class="book-spine"></span>
+                           </div>
+                       </div>
+                       <div class="book-info">
+                           <h3 class="book-title">Neon Dreams</h3>
+                           <p class="book-author">Kai Zang</p>
+                           <p class="book-price">$19.99</p>
+                           <button class="btn-add">Add to Bag</button>
+                       </div>
+                   </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container newsletter-container">
+                <h2 class="section-title">Stay Inspired</h2>
+                <p>Join our community of readers and get weekly book recommendations.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">Lumina.</a>
+                <p>&copy; 2025 Lumina Bookstore. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Shop</h4>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Bestsellers</a>
+                    <a href="#">Staff Picks</a>
+                </div>
+                <div class="link-column">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="link-column">
+                    <h4>Social</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
